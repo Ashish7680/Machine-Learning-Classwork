@@ -1,0 +1,47 @@
+f X5 : 8
+f X5 : 8
+Enter the Value of Y5 : 9
+Enter the Intersection B0 : 2
+Enter the Slope B1 : 30
+Enter the Learning Rate A(alpha) : f X5 : 8
+Enter the Value of Y5 : 9
+Enter the Intersection B0 : 2
+Enter the Slope B1 : 30
+Enter the Learning Rate A(alpha) : 0.5 e B1     : -261.3
+Intersection B0 Initially : 2.0  f X5 : 8
+Enter the Value of Y5 : 9
+Enter the Intersection B0 : 2        rcept B0 : -50.2
+Enter the Slope B1 : 30
+Enter the Learning Rate A(alpha) : 0.5
+f X5 : 8
+Enter the Value of Y5 : 9
+Enter the Intersection B0 : 2       er the no of Iteration : 2    
+Enter the Slope B1 : 30
+Enter the Learning Rate A(alpha) : 0.5
+f X5 : 8
+Enter the Value of Y5 : 9
+Enter the Intersection B0 : 2      ter the no of Iteration : 2    
+Enter the Slope B1 : 30
+Enter the Learning Rate A(alpha) : 0.5
+f X5 : 8
+Enter the Value of Y5 : 9        
+Enter the Intersection B0 : 2    
+Enter the Slope B1 : 30
+Enter the Learning Rate A(alpha) : 0.5
+f X5 : 8
+Enter the Value of Y5 : 9        Initially : 30.
+f X5 : 8
+Enter the Value of Y5 : 9
+Enter the Intersection B0 : 2
+Enter the Slope B1 : 30
+Enter the Learning Rate A(alpha) : 0.5
+Intersection B0 Initially : 2.0
+Slope B1 Initially : 30.0
+Enter the no of Iteration : 2
+Intercept B0 : -50.2
+Slope B1     : -261.3
+Loss         : 8487.4
+
+Intercept B0 : 448.03999999999996
+Slope B1     : 2454.3599999999997
+Loss         : 737986.7559999999
